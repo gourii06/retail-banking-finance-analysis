@@ -13,7 +13,7 @@ A financial-health review of a retail bank's customers, accounts, transactions a
 A retail bank wants a financial-health review of its customers, accounts, transactions and loan book (2021-2023, INR).
 
 The goal is to find customer segments, spending behaviour, fraud patterns, credit risk and branch performance, and recommend actions for the risk and growth teams.
-
+📌 Note: This project uses a synthetic (simulated) dataset created for learning and portfolio purposes. It does not represent any real bank, branch or customer.
 ---
 
 ## 🗂️ Database Tables
